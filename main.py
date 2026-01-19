@@ -4,7 +4,7 @@ import os
 from collections import deque
 import time
 
-
+# Edit for github
 mp_hands = mp.solutions.hands
 mp_draw = mp.solutions.drawing_utils
 
